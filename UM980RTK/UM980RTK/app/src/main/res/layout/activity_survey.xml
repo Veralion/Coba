@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SURVEY"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnMulaiSurvey"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="MULAI SURVEY" />
+
+        <TextView
+            android:id="@+id/txtSurveyStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"
+            android:text="Belum memulai survey"
+            android:textStyle="italic" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_card"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/txtLat"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Latitude: -" />
+
+            <TextView
+                android:id="@+id/txtLon"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Longitude: -" />
+
+            <TextView
+                android:id="@+id/txtHeight"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Height: -" />
+
+            <TextView
+                android:id="@+id/txtFix"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fix: -" />
+
+            <TextView
+                android:id="@+id/txtSatellites"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jumlah Satelit: -" />
+
+            <TextView
+                android:id="@+id/txtHdop"
+                style="@style/DataText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="HDOP: -" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSimpanHasil"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="16dp"
+            android:text="SIMPAN HASIL" />
+
+    </LinearLayout>
+</ScrollView>
